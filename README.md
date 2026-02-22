@@ -1,5 +1,13 @@
 ## Hi there 👋
+I'm Alayza, a security engineer based in the United States.
 
+I design and support **systems** that actually work and solve the problems that sratch that itch in your brain. Chances are if there is a way to do something more efficiently im already working on how to fix it!
+
+TECH STACK: Infrastructure + Cloud (Azure/AWS) + Automate (Python/shell) + Incident Engineering
+
+TOOLS: Atlassian (Confluence, JIRA, etc) | Salesforce | ZenDesk
+
+HOBBIES: Gym, gardening, interior design
 <!--
 **alayzar/alayzar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
